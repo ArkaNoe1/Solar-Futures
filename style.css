@@ -542,11 +542,17 @@ blockquote cite {
   color: var(--color-accent);
 }
 
+#hero .image img {
+  border: 1px solid;
+  width: 55%;
+}
+
 
 @media (max-width: 768px) {
   :root[data-text="large"] {
     --space-30: 0.625rem;
   }
+
   .european {
     width: clamp(120px, 15vw, 150px);
     height: auto;
@@ -591,6 +597,10 @@ blockquote cite {
 
   .news-item p {
     margin-bottom: 0;
+  }
+
+  #hero .image img {
+    width: 100%;
   }
 
 }
